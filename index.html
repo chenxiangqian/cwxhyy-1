@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="description" content="萌宠洗护 — 高端宠物洗护、美容与在线预约。猫咪狗狗洗澡、修毛、基础护理。">
+  <title>萌宠洗护 · 高端宠物洗护预约</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="nav">
+      <a href="./index.html" class="nav-brand">
+        <img src="./assets/logo.png" alt="" class="nav-logo" width="36" height="36" onerror="this.classList.add('is-placeholder');this.removeAttribute('src');">
+        <span class="nav-brand-text">
+          <span class="nav-brand-name">萌宠洗护</span>
+          <span class="nav-brand-en">PET CARE</span>
+        </span>
+      </a>
+      <div class="nav-actions">
+        <a href="./booking.html" class="btn btn-primary btn-nav">立即预约</a>
+        <button type="button" class="nav-menu-btn" aria-label="菜单"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <nav class="nav-drawer" aria-hidden="true">
+      <div class="nav-drawer-panel">
+        <a href="./index.html">首页</a>
+        <a href="./services.html">服务与价格</a>
+        <a href="./environment.html">洗护环境</a>
+        <a href="./reviews.html">客户评价</a>
+        <a href="./booking.html">立即预约</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <p class="hero-label">高端宠物洗护预约</p>
+      <h1 class="hero-lead">让毛孩子，<br>安心变干净</h1>
+      <p class="hero-sub">猫咪 / 狗狗洗澡、美容、修毛与基础护理</p>
+      <div class="hero-actions">
+        <a href="./booking.html" class="btn btn-primary">立即预约</a>
+        <a href="./services.html" class="btn btn-secondary">查看服务</a>
+      </div>
+      <div class="hero-video-wrap">
+        <video class="hero-video" autoplay muted loop playsinline poster="./assets/hero-poster.jpg">
+          <source src="./assets/hero-grooming.mp4" type="video/mp4">
+        </video>
+        <div class="media-placeholder" data-label="主视觉" style="display:none;position:absolute;inset:0;"></div>
+      </div>
+    </section>
+
+    <div class="tags-row section">
+      <div class="tag-card">
+        <svg class="tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M8 7h8M6 11h12M8 15h8"/></svg>
+        <strong>一宠一护</strong>
+      </div>
+      <div class="tag-card">
+        <svg class="tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>
+        <strong>流程透明</strong>
+      </div>
+      <div class="tag-card">
+        <svg class="tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 3v4M16 3v4M4 11h16"/></svg>
+        <strong>支持预约</strong>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2 class="section-title">为毛孩子准备的温柔护理</h2>
+      <div class="service-grid">
+        <a href="./services.html" class="service-card">
+          <svg class="service-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 12c0-2 2-4 4-4s4 2 4 4-2 4-4 6-4-4-4-6z"/></svg>
+          <h3>日常洗护</h3>
+          <p>深层清洁，温和护理</p>
+        </a>
+        <a href="./services.html" class="service-card">
+          <svg class="service-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 18l4-8 4 4 4-10"/></svg>
+          <h3>造型美容</h3>
+          <p>修剪造型，清爽好看</p>
+        </a>
+        <a href="./services.html" class="service-card">
+          <svg class="service-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="14" rx="6" ry="5"/><path d="M9 10h6M10 7h4"/></svg>
+          <h3>猫咪专护</h3>
+          <p>预约制，温柔少应激</p>
+        </a>
+        <a href="./services.html" class="service-card">
+          <svg class="service-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v16M8 8h8M8 16h8"/></svg>
+          <h3>单项护理</h3>
+          <p>修甲、耳部、脚底毛</p>
+        </a>
+      </div>
+      <div class="section-cta">
+        <a href="./services.html" class="btn btn-secondary">查看全部服务</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">干净透明的洗护环境</h2>
+      <p class="section-desc">从洗护区到等候区，每一步都让主人更放心。</p>
+      <a href="./environment.html" class="env-preview">
+        <img src="./assets/grooming-room.jpg" alt="洗护区" width="100%" onerror="this.style.display='none';this.nextElementSibling&&(this.nextElementSibling.style.display='flex');">
+        <div class="media-placeholder" data-label="洗护环境" style="display:none;min-height:200px;"></div>
+      </a>
+      <div class="section-cta">
+        <a href="./environment.html" class="btn btn-secondary">查看环境</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">主人放心，毛孩子舒服</h2>
+      <div class="carousel" data-carousel data-autoplay="6000">
+        <div class="carousel-track">
+          <div class="carousel-slide">
+            <div class="review-card">
+              <p>小丸子第一次来洗护，店员很耐心，洗完毛发蓬松柔软，整个过程很安心。</p>
+              <cite>— 宠物主人</cite>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button type="button" class="carousel-btn carousel-prev" aria-label="上一条">‹</button>
+          <div class="carousel-dots"></div>
+          <button type="button" class="carousel-btn carousel-next" aria-label="下一条">›</button>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="./reviews.html" class="btn btn-secondary">查看更多评价</a>
+      </div>
+    </section>
+
+    <section class="section cta-block">
+      <h2 class="section-title">想给毛孩子预约一次安心洗护？</h2>
+      <p class="section-desc">留下信息，我们会尽快与您确认时间和价格。</p>
+      <a href="./booking.html" class="btn btn-primary">立即预约</a>
+    </section>
+
+    <div class="footer-space"></div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="description" content="萌宠洗护快速预约 — 留下信息，确认预约时间与价格。">
+  <title>快速预约 · 萌宠洗护</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="page-header">
+      <a href="./index.html" class="back-link">← 返回首页</a>
+      <h1 class="page-title">快速预约</h1>
+      <p class="page-subtitle">留下信息，我们会尽快与您确认预约时间和价格。</p>
+    </header>
+
+    <section class="section is-visible">
+      <form id="booking-form" class="booking-card" novalidate>
+        <div class="form-group">
+          <label for="petType">宠物类型</label>
+          <select id="petType" name="petType" required>
+            <option value="">请选择</option>
+            <option value="狗狗">狗狗</option>
+            <option value="猫咪">猫咪</option>
+            <option value="其他">其他</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="service">服务项目</label>
+          <select id="service" name="service" required>
+            <option value="">请选择</option>
+            <option value="日常洗护">日常洗护</option>
+            <option value="造型美容">造型美容</option>
+            <option value="猫咪专护">猫咪专护</option>
+            <option value="单项护理">单项护理</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">预约日期</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">联系电话</label>
+          <input type="tel" id="phone" name="phone" required placeholder="请输入手机号" autocomplete="tel">
+        </div>
+        <div class="form-group">
+          <label for="note">备注</label>
+          <input type="text" id="note" name="note" placeholder="宠物品种、体重、毛量、特殊需求等">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">提交预约信息</button>
+      </form>
+    </section>
+    <div class="footer-space"></div>
+  </div>
+
+  <div id="booking-modal" class="modal-overlay" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <p id="modal-title">已收到预约信息，我们会尽快与您确认。</p>
+      <button type="button" id="modal-close" class="btn btn-primary">好的</button>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
